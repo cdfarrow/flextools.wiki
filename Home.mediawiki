@@ -34,7 +34,7 @@ The following modules are included:
 * Supports 32 and 64 bit Windows (Note, however, that 32 bit Python is required on 64 bit Windows)
 
 ==Setup==
-* Unzip [file:FlexApps1.2.1.zip FlexApps] to a folder where you have read/write access (i.e. Program Files is not a good place.)
+* Unzip [https://www.dropbox.com/s/cnolf9rvrj95pvt/FlexApps1.2.1.zip?dl=0 FLExApps] to a folder where you have read/write access (i.e. Program Files is not a good place.)
 
 Run FLExTools using the script file ''FlexTools.vbs''
 
