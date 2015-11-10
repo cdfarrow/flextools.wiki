@@ -1,18 +1,20 @@
 Welcome to the FLExTools wiki!
 
-''24 February 2015: v1.2.3 released.'' This update fixes problems when upgrading FieldWorks. It has been tested with FieldWorks 8.1.3.
+''10 November 2015: v1.2.4 released.'' This version is updated to work with FieldWorks 8.2.2.
 
 Go to the Setup section below for the download link.
 
 =FLExTools=
-FLExTools is an application for running Python scripts on a Fieldworks database. All the UI and script management is provided. Simply create a small Python script (a ''Module'') to do the processing work and then run it from FLExTools. Modules can be grouped into ''Collections'' so that a whole set of scripts can be run with one button click.
+FLExTools is an application for running Python scripts against a Fieldworks database. All the UI and script management is provided. Simply create a small Python script (a ''Module'') to do the processing work and then run it from FLExTools. Modules can be grouped into ''Collections'' so that a whole set of scripts can be run with one button click.
 
-Use FLExTools with your lexical or textual data to do such things as:
+FLExTools operates on lexical or textual data to do such things as:
 * Consistency checks
 * Report on missing data or duplicate data
 * Create custom reports or export formats
 * Perform custom analysis
-* Modify data fields in ways that aren't convenient within FLEx
+* Update fields in ways that aren't convenient within FLEx
+
+For an overview of what FLExTools can do, see the second half of [https://vimeo.com/131883964 this podcast] by Ron Lockwood and Doug Higby. "If you like the power of Bulk Edit... this gives you more."
 
 ==Modules==
 The following modules are included:
@@ -36,7 +38,7 @@ The following modules are included:
 * Supports 32 and 64 bit Windows (Note, however, that 32 bit Python is required on 64 bit Windows)
 
 ==Setup==
-* Unzip [https://www.dropbox.com/s/lghabb70aiw9ga5/FLExApps1.2.3.zip?dl=1 FLExApps] to a folder where you have read/write access (i.e. Program Files is not a good place.)
+* Unzip [https://www.dropbox.com/s/pl1ss5gqw80ccmf/FLExTools1.2.4.zip?dl=1 FLExTools] to a folder where you have read/write access (i.e. not C:\Program Files.)
 
 Run FLExTools using the script file ''FlexTools.vbs''
 
@@ -50,6 +52,6 @@ The zip file also contains some extras:
 FlexicanJumpingBean is a simple utility to jump to places in FLEx from a taskbar icon. Useful for doing a Fieldworks presentation where you want to show different parts of the application without having to take the time to navigate there.
 * Requires [http://www.wxpython.org/ WxPython]
 
-==Further Information== 
+=Further Information=
 * The FieldWorks database is accessed through an interface called FDO. See [http://fieldworks.sil.org/wp-content/TechnicalDocs/Python%20database%20access.doc Python database access.doc] on the FieldWorks site for more information on using FDO with Python.
-* FlexApps uses [http://pythonnet.sourceforge.net/ Python.NET] to work with Fieldworks. [http://www.codeplex.com/Wiki/View.aspx?ProjectName=IronPython IronPython] could theoretically be used, however I had problems when I first tried, and haven't tried again in the last couple of years.
+* FlexApps uses [http://pythonnet.sourceforge.net/ Python.NET] to work with Fieldworks. [http://www.codeplex.com/Wiki/View.aspx?ProjectName=IronPython IronPython] could theoretically be used, however I had problems when I first tried, and haven't tried again in the last few years.
