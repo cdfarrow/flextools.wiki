@@ -1,6 +1,6 @@
 Welcome to the FLExTools wiki!
 
-''10 November 2015: v1.2.4 released.'' This version is updated to work with FieldWorks 8.2.2.
+''8 August 2016: v1.2.5 released.'' This version works with FieldWorks 8.3.0 and Python 2.7.11. See history.txt for a full list of changes.
 
 Go to the Setup section below for the download link.
 
@@ -23,6 +23,10 @@ The following modules are included:
 * Reports.Lexicon_Statistics: reports how many senses have definitions and examples.
 * Reports.Database_Information: lists writing systems, custom fields, and parts of speech.
 
+* Export.Dump_All_Headwords_To_File: writes all headwords to a text file.
+* Export.Dump_Published_Headwords_To_File: writes all published headwords to a text file.
+* Export.Dump_Texts_To_File: writes all texts to a text file.
+
 * Duplicates.Find_Duplicate_Entries: finds potential duplicate entries and tags them ready for merging.
 * Duplicates.Merge_Entries: merges entries according to user-defined control tags.
 * Duplicates.Merge_Senses: merges duplicate senses.
@@ -30,6 +34,10 @@ The following modules are included:
 * Chinese.Update_Tonenumber_Fields: generates Pinyin with tone numbers from Chinese characters.
 * Chinese.Update_Pinyin_Fields: generates Pinyin with tone diacritics from the tone numbers.
 * Chinese.Update_Reversal_Sort_Field: generates a Chinese sort field for the Chinese Reversal Index.
+* Chinese.Generate_Reversal_Sort_Field_Only: generates the sort field for the Chinese Reversal Index without updating Pinyin in the lexicon.
+
+* Utilities.Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
+
 
 ==Requirements==
 * 32 bit Python 2.5, 2.6 or 2.7 ([http://python.org python.org])
@@ -38,9 +46,11 @@ The following modules are included:
 * Supports 32 and 64 bit Windows (Note, however, that 32 bit Python is required on 64 bit Windows)
 
 ==Setup==
-* Unzip [https://www.dropbox.com/s/pl1ss5gqw80ccmf/FLExTools1.2.4.zip?dl=1 FLExTools] to a folder where you have read/write access (i.e. not C:\Program Files.)
+* Unzip [https://www.dropbox.com/s/ijeoc0hn3s2mu9q/FLExTools1.2.5.zip?dl=1 FLExTools] to a folder where you have read/write access (i.e. not C:\Program Files.)
 
 Run FLExTools using the script file ''FlexTools.vbs''
+
+For debugging run FlexTools_Debug.bat and check error.log for more information.
 
 =Extras=
 The zip file also contains some extras:
