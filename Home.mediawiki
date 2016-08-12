@@ -43,7 +43,7 @@ The following modules are included:
 * 32 bit Python 2.5, 2.6 or 2.7 ([http://python.org python.org])
 * Fieldworks 7.2 or greater, or Fieldworks 8 ([http://fieldworks.sil.org/ sil.org])
 
-* Supports 32 and 64 bit Windows (Note, however, that 32 bit Python is required on 64 bit Windows)
+* Windows (Note that 32 bit Python is required even on 64 bit Windows)
 
 ==Setup==
 * Unzip [https://www.dropbox.com/s/ijeoc0hn3s2mu9q/FLExTools1.2.5.zip?dl=1 FLExTools] to a folder where you have read/write access (i.e. not C:\Program Files.)
