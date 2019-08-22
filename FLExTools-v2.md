@@ -15,9 +15,8 @@ Windows
 1. Install [Python 2.7](https://www.python.org/downloads/windows/), choosing 32 or 64 bit to match the Fieldworks installation.
 
 2. Get FLExTools with either:
-
-   * git clone https://github.com/cdfarrow/flextools.git; OR
-   * Download and install the [zip file](https://github.com/cdfarrow/flextools/archive/master.zip)
+  * ```git clone https://github.com/cdfarrow/flextools.git```; OR
+  * Download and install the [zip file](https://github.com/cdfarrow/flextools/archive/master.zip)
 
 3. Install with:
 ```
