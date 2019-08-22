@@ -1,4 +1,6 @@
-=Introduction=
+Introduction
+============
+
 FLExTools is an application for running Python scripts against a Fieldworks database. All the UI and script management is provided. Simply create a small Python script (a ''Module'') to do the processing work and then run it from FLExTools. Modules can be grouped into ''Collections'' so that a whole set of scripts can be run with one button click.
 
 FLExTools operates on lexical or textual data to do such things as:
@@ -8,10 +10,11 @@ FLExTools operates on lexical or textual data to do such things as:
 * Perform custom analysis
 * Update fields in ways that aren't convenient within FLEx
 
-For an overview of what FLExTools can do, see the second half of [https://vimeo.com/131883964 this podcast] by Ron Lockwood and Doug Higby. "If you like the power of Bulk Edit... this gives you more."
+For an overview of what FLExTools can do, see the second half of this [podcast](https://vimeo.com/131883964) by Ron Lockwood and Doug Higby. "If you like the power of Bulk Edit... this gives you more."
 
-=Versions=
+Versions
+========
 
-[[FLExTools-v1 |FLExTools version 1]] supports Fieldworks 7 & 8
+[FLExTools version 1](FLExTools-v1) supports Fieldworks 7 & 8
 
-[[FLExTools-v2 |FLExTools version 2]] is under development and supports Fieldworks 9.
+[FLExTools version 2](FLExTools-v2) is under development and supports Fieldworks 9.
