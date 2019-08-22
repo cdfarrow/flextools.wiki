@@ -26,7 +26,6 @@ The following modules are included in FLExTools 1.2.5:
 
 * Utilities.Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
 
-
 =Requirements=
 * 32 bit Python 2.5, 2.6 or 2.7 (Note that 32 bit Python is required even on 64 bit Windows) ([http://python.org python.org])
 * Fieldworks 7.2 or greater, or Fieldworks 8 ([https://software.sil.org/fieldworks/ sil.org])
@@ -51,4 +50,4 @@ FlexicanJumpingBean is a simple utility to jump to places in FLEx from a taskbar
 
 =Further Information=
 * The FieldWorks database is accessed through an interface called FDO. See [http://fieldworks.sil.org/wp-content/TechnicalDocs/Python%20database%20access.doc Python database access.doc] on the FieldWorks site for more information on using FDO with Python.
-* FlexApps uses [http://pythonnet.sourceforge.net/ Python.NET] to work with Fieldworks.
+* FLExTools uses [http://pythonnet.sourceforge.net/ Python.NET] to interface with Fieldworks.
