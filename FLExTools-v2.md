@@ -56,6 +56,12 @@ The following modules are included in FLExTools 2.0.0 Beta:
 
 * Utilities.Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
 
+Migrating from FLExTools 1
+==========================
+Modules written for FLExTools 1 need several minor changes to work with FLExTools 2. 
+
+See the [Migration Guide](./FLExTools-1to2-Migration-Guide)
+
 Further Information
 ===================
 * FLExTools runs as a .NET application (using [Python.NET](http://pythonnet.sourceforge.net/)), which means that any .NET libraries can be used by FLExTools modules.
