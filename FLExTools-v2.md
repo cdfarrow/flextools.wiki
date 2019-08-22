@@ -12,14 +12,20 @@ Setup
 
 Windows
 -------
-* Install Python 2.7, choosing 32 or 64 bit to match the Fieldworks installation.
-* Open a command prompt in the location where FLExTools will be installed.
-* Run 
+1. Install [Python 2.7](https://www.python.org/downloads/windows/), choosing 32 or 64 bit to match the Fieldworks installation.
+
+2. Get FLExTools with either:
+
+   * git clone https://github.com/cdfarrow/flextools.git; OR
+   * Download and install the [zip file](https://github.com/cdfarrow/flextools/archive/master.zip)
+
+3. Install with:
 ```
-git clone https://github.com/cdfarrow/flextools.git
+   pip install -r requirements.txt
+   (OR python -m pip install -r requirements.txt)
 ```
 
-Run FLExTools using the script file ''FlexTools.vbs''
+4. Run FLExTools using the script file ''FlexTools.vbs''
 
 For debugging, run FlexTools_Debug.bat and check flextools.log for more information.
 
@@ -37,6 +43,7 @@ The following modules are included in FLExTools 2.0.0 Beta:
 
 * Export.Dump_All_Headwords_To_File: writes all headwords to a text file.
 * Export.Dump_Published_Headwords_To_File: writes all published headwords to a text file.
+* Export.Dump_Semantic_Domains_To_File: writes the whole semantic domain list to a text file.
 * Export.Dump_Texts_To_File: writes all texts to a text file.
 
 * Duplicates.Find_Duplicate_Entries: finds potential duplicate entries and tags them ready for merging.
@@ -52,5 +59,5 @@ The following modules are included in FLExTools 2.0.0 Beta:
 
 Further Information
 ===================
-* FLExTools runs as a .NET application (using [Python.NET](http://pythonnet.sourceforge.net/), which means that any .NET libraries can be used by FLExTools modules.
+* FLExTools runs as a .NET application (using [Python.NET](http://pythonnet.sourceforge.net/)), which means that any .NET libraries can be used by FLExTools modules.
 * FLExTools uses the [flexlibs](https://github.com/cdfarrow/flexlibs) library to interface with Fieldworks.
