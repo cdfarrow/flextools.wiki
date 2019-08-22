@@ -1,0 +1,56 @@
+Introduction
+============
+FLExTools version 2 is under development. The Beta version currently supports:
+* FieldWorks 9 (32 bit and 64 bit)
+* Python 2.7 
+* Windows (32 bit and 64 bit)
+
+Linux (Ubuntu) support is nearly complete, and Python 3 support is in progress.
+
+Setup
+=====
+
+Windows
+-------
+* Install Python 2.7, choosing 32 or 64 bit to match the Fieldworks installation.
+* Open a command prompt in the location where FLExTools will be installed.
+* Run 
+```
+git clone https://github.com/cdfarrow/flextools.git
+```
+
+Run FLExTools using the script file ''FlexTools.vbs''
+
+For debugging, run FlexTools_Debug.bat and check flextools.log for more information.
+
+Linux
+-----
+(Information coming soon...)
+
+Modules
+=======
+The following modules are included in FLExTools 2.0.0 Beta:
+* Reports.Lexeme_Usage_In_Corpus: counts usage of lexemes in the text corpus.
+* Reports.Text_Statistics: reports word-counts and averages for all texts.
+* Reports.Lexicon_Statistics: reports how many senses have definitions and examples.
+* Reports.Database_Information: lists writing systems, custom fields, and parts of speech.
+
+* Export.Dump_All_Headwords_To_File: writes all headwords to a text file.
+* Export.Dump_Published_Headwords_To_File: writes all published headwords to a text file.
+* Export.Dump_Texts_To_File: writes all texts to a text file.
+
+* Duplicates.Find_Duplicate_Entries: finds potential duplicate entries and tags them ready for merging.
+* Duplicates.Merge_Entries: merges entries according to user-defined control tags.
+* Duplicates.Merge_Senses: merges duplicate senses.
+
+* Chinese.Update_Tonenumber_Fields: generates Pinyin with tone numbers from Chinese characters.
+* Chinese.Update_Pinyin_Fields: generates Pinyin with tone diacritics from the tone numbers.
+* Chinese.Update_Reversal_Sort_Field: generates a Chinese sort field for the Chinese Reversal Index.
+* Chinese.Generate_Reversal_Sort_Field_Only: generates the sort field for the Chinese Reversal Index without updating Pinyin in the lexicon.
+
+* Utilities.Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
+
+Further Information
+===================
+* FLExTools runs as a .NET application (using [Python.NET](http://pythonnet.sourceforge.net/), which means that any .NET libraries can be used by FLExTools modules.
+* FLExTools uses the [flexlibs](https://github.com/cdfarrow/flexlibs) library to interface with Fieldworks.
