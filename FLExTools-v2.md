@@ -12,7 +12,7 @@ Setup
 
 Windows
 -------
-1. Install [Python 2.7](https://www.python.org/downloads/windows/), choosing 32 or 64 bit to match the Fieldworks installation.
+1. Install [Python 2.7 or 3.8](https://www.python.org/downloads/windows/), choosing 32 or 64 bit to match the Fieldworks installation.
 
 2. Install [git for Windows](https://git-scm.com/download/win) (needed for installing some library dependencies)
 
