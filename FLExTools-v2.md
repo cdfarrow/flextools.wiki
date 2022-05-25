@@ -5,7 +5,7 @@ FLExTools version 2 is under development. The Beta version currently supports:
 * Python 2.7, 3.5-3.8 (As of December 2021 the pythonnet library doesn't support > 3.8)
 * Windows (32 bit and 64 bit)
 
-Linux (Ubuntu) support is nearly complete, and Python 3 support is in progress.
+Linux (Ubuntu) support is nearly complete.
 
 Setup
 =====
