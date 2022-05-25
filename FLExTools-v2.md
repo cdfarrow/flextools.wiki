@@ -2,7 +2,7 @@ Introduction
 ============
 FLExTools version 2 is under development. The Beta version currently supports:
 * FieldWorks 9 (32 bit and 64 bit)
-* Python 2.7, 3.4-3.8 (As of December 2021 the pythonnet library doesn't support > 3.8)
+* Python 2.7, 3.5-3.8 (As of December 2021 the pythonnet library doesn't support > 3.8)
 * Windows (32 bit and 64 bit)
 
 Linux (Ubuntu) support is nearly complete, and Python 3 support is in progress.
@@ -36,7 +36,7 @@ Linux
 
 Modules
 =======
-The following modules are included in FLExTools 2.0.0 Beta:
+The following modules are included in FLExTools:
 * Reports.Lexeme_Usage_In_Corpus: counts usage of lexemes in the text corpus.
 * Reports.Text_Statistics: reports word-counts and averages for all texts.
 * Reports.Lexicon_Statistics: reports how many senses have definitions and examples.
