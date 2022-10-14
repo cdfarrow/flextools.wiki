@@ -21,7 +21,7 @@ Windows
 3. Install FLExTools with:
 ```
    pip install -r requirements.txt
-   (OR python -m pip install -r requirements.txt)
+   (OR py -m pip install -r requirements.txt)
 ```
 
 4. Run FLExTools using the script file ``FlexTools.vbs``. Note: If you have a version of Python later than 3.8 installed, then you may need to edit the FlexTools.bat to override the Python version with ``py -3.8``.)
