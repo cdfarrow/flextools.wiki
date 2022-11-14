@@ -15,6 +15,7 @@ For an overview of what FLExTools can do, see the second half of this [podcast](
 Versions
 ========
 
-[FLExTools version 1](FLExTools-v1) supports Fieldworks 7 & 8
+The current version is [FLExTools version 2](FLExTools-v2), which supports Fieldworks 9.
 
-[FLExTools version 2](FLExTools-v2) is under development and supports Fieldworks 9.
+[FLExTools version 1](FLExTools-v1) supports Fieldworks 7 & 8.
+
