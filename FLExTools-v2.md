@@ -1,6 +1,6 @@
 Introduction
 ============
-FLExTools version 2.1.2 is the latest version. It supports:
+FLExTools version 2.2.0 is the latest version. It supports:
 * FieldWorks 9 (32 bit and 64 bit)
 * Python 3.5-3.8 (As of December 2021 the pythonnet library doesn't support > 3.8)
 * Windows (32 bit and 64 bit)
@@ -12,18 +12,13 @@ Windows
 -------
 1. Install [Python 3.8](https://www.python.org/downloads/release/python-3810/), choosing 32 or 64 bit to match the FieldWorks installation.
 
-2. Get FLExTools with either:
-  * ```git clone https://github.com/cdfarrow/flextools.git```; OR
-  * Download and install the zip file from [here](https://github.com/cdfarrow/flextools/releases)
+2. Download and install the latest zip file from [here](https://github.com/cdfarrow/flextools/releases)
 
-3. Install FLExTools with:
+3. Install FLExTools by running ``InstallOrUpdate.vbs``.
 
-   ```pip install -r requirements.txt```
-   (OR ```py -m pip install -r requirements.txt```)
+4. Run FLExTools using ``FlexTools.vbs``.
 
-4. Run FLExTools using the script file ``FlexTools.vbs``. Note: If you have a version of Python later than 3.8 installed, then you may need to edit the FlexTools.bat to override the Python version with ``py -3.8``.
-
-For debugging, run ``FlexTools_Debug.bat`` and check ``flextools.log`` for more information.
+For debugging, run ``FlexTools_Debug.vbs`` and check ``flextools.log`` for more information.
 
 Linux
 -----
