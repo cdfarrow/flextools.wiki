@@ -1,6 +1,6 @@
 Introduction
 ============
-FLExTools version 2.2.0 is the latest version. It supports:
+FLExTools version 2.2.2 is the latest version. It supports:
 * FieldWorks 9 (32 bit and 64 bit)
 * Python 3.5-3.8 (As of December 2021 the pythonnet library doesn't support > 3.8)
 * Windows (32 bit and 64 bit)
@@ -51,6 +51,12 @@ The following modules are included in FLExTools:
   * Update_Pinyin_Fields: generates Pinyin with tone diacritics from the tone numbers.
   * Update_Reversal_Index_Sort_Field: generates a Chinese sort field for the Chinese Reversal Index.
   * Generate_Reversal_Index_Sort_Field_Only: generates the sort field for the Chinese Reversal Index without updating Pinyin in the lexicon.
+
+* Integrity Checks
+  * Check_Count_of_Lexemes_in_Corpus
+
+* Restructure Data
+  * Convert_custom_plurals_to_variants
 
 * Utilities
   * Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
