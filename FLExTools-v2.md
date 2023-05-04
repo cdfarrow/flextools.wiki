@@ -53,10 +53,10 @@ The following modules are included in FLExTools:
   * Generate_Reversal_Index_Sort_Field_Only: generates the sort field for the Chinese Reversal Index without updating Pinyin in the lexicon.
 
 * Integrity Checks
-  * Check_Count_of_Lexemes_in_Corpus
+  * Check_Count_of_Lexemes_in_Corpus: Counts the number of lexemes used in the text corpus using two different methods in order to help diagnose potential data corruption.
 
 * Restructure Data
-  * Convert_custom_plurals_to_variants
+  * Convert_custom_plurals_to_variants: Convert data for plurals that has been entered in custom fields to variant entries (of type Plural).
 
 * Utilities
   * Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
