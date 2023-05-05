@@ -10,11 +10,11 @@ Setup
 
 Windows
 -------
-1. Install [Python 3.8](https://www.python.org/downloads/release/python-3810/), choosing 32 or 64 bit to match the FieldWorks installation.
+1. Install [Python 3.8](https://www.python.org/downloads/release/python-3810/). In the Files section, choose the 32 or 64 bit installer to match the FieldWorks installation.
 
-2. Download and install the latest zip file from [here](https://github.com/cdfarrow/flextools/releases)
+2. Download and unzip the latest FLExTools zip file from [here](https://github.com/cdfarrow/flextools/releases)
 
-3. Install FLExTools by running ``InstallOrUpdate.vbs``.
+3. Install the FLExTools dependencies by running ``InstallOrUpdate.vbs``.
 
 4. Run FLExTools using ``FlexTools.vbs``.
 
