@@ -2,7 +2,7 @@ Introduction
 ============
 FLExTools version 2.2.2 is the latest version. It supports:
 * FieldWorks 9 (32 bit and 64 bit)
-* Python 3.5-3.8 (As of December 2021 the pythonnet library doesn't support > 3.8)
+* Python 3.5-3.8 only
 * Windows (32 bit and 64 bit)
 
 Setup
