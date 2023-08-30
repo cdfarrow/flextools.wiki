@@ -1,8 +1,8 @@
 Introduction
 ============
-FLExTools version 2.2.2 is the latest version. It supports:
+FLExTools version 2.3.0 is the latest version. It supports:
 * FieldWorks 9 (32 bit and 64 bit)
-* Python 3.5-3.8 only
+* Python 3.6 - 3.11
 * Windows (32 bit and 64 bit)
 
 Setup
@@ -10,9 +10,9 @@ Setup
 
 Windows
 -------
-1. Install [Python 3.8](https://www.python.org/downloads/release/python-3810/). In the Files section, choose the 32 or 64 bit installer to match the FieldWorks installation.
+1. Install [Python](https://www.python.org/downloads/).
 
-2. Download and unzip the latest FLExTools zip file from [here](https://github.com/cdfarrow/flextools/releases)
+2. Download and unzip the latest FLExTools zip file from [here](https://github.com/cdfarrow/flextools/releases).
 
 3. Install the FLExTools dependencies by running ``InstallOrUpdate.vbs``.
 
@@ -35,10 +35,10 @@ The following modules are included in FLExTools:
   * Project_Information: lists the project's writing systems, custom fields, and parts of speech.
 
 * Export
-  * Dump_All_Headwords_To_File: writes all headwords to a text file.
-  * Dump_Published_Headwords_To_File: writes all published headwords to a text file.
-  * Dump_Semantic_Domains_To_File: writes the whole semantic domain list to a text file.
-  * Dump_Texts_To_File: writes all texts to a text file.
+  * Export_All_Headwords_To_File: writes all headwords to a text file.
+  * Export_Published_Headwords_To_File: writes all published headwords to a text file.
+  * Export_Semantic_Domains_To_File: writes the whole semantic domain list to a text file.
+  * Export_Texts_To_File: writes all texts to a text file.
 
 * Duplicates
   * Find_Duplicate_Definitions: finds duplicate definitions in the same entry.
