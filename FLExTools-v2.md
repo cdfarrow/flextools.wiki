@@ -61,9 +61,9 @@ The following modules are included in FLExTools:
 * Utilities
   * Approve_Spelling_of_Numbers: sets the spelling status to Approved for all numerical wordforms (e.g. "100".)
 
-Migrating from FLExTools 1
+Migrating from FLExTools v1
 ==========================
-Modules written for FLExTools 1 need several minor changes to work with FLExTools 2. 
+Modules written for FLExTools v1 need several minor changes to work with FLExTools 2. 
 
 See the [Migration Guide](./FLExTools-1to2-Migration-Guide)
 
