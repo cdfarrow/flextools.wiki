@@ -19,3 +19,6 @@ The current version is [FLExTools version 2](FLExTools-v2), which supports Field
 
 [FLExTools version 1](FLExTools-v1) supports Fieldworks 7 & 8.
 
+Licence
+=======
+FLExTools is licensed under [LGPL](http://www.gnu.org/licenses/lgpl-2.1.html) version 2.1 or later.
