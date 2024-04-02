@@ -1,7 +1,7 @@
 Introduction
 ============
 
-FLExTools is an application for running Python scripts on a [Fieldworks](https://software.sil.org/fieldworks/) database. All the UI and script management is provided. Simply create a small Python script (a *Module*) to do the processing work and then run it from FLExTools. Modules can be grouped into *Collections* so that a whole set of scripts can be run with one button click.
+FLExTools is an application for running Python scripts on a [Fieldworks](https://software.sil.org/fieldworks/) database. All the UI and script management is provided. Simply create a small Python script (a *module*) to do the processing work and then run it from FLExTools. Modules can be grouped into *collections* so that a whole set of scripts can be run with one button click.
 
 FLExTools operates on lexical or textual data to do such things as:
 * Consistency checks
