@@ -70,4 +70,4 @@ See the [Migration Guide](./FLExTools-1to2-Migration-Guide)
 Further Information
 ===================
 * FLExTools runs as a .NET application (using [Python.NET](https://github.com/pythonnet/pythonnet)), which means that any .NET libraries can be used by FLExTools modules.
-* FLExTools uses the [flexlibs](https://github.com/cdfarrow/flexlibs) library to interface with Fieldworks.
+* FLExTools uses the [flexlibs](https://github.com/cdfarrow/flexlibs/wiki) library to interface with Fieldworks.
