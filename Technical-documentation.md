@@ -7,7 +7,6 @@ For further documentation on the LCM, refer to:
      * (Note that on Windows 10/11 you need to right-click the downloaded file, choose Properties and check the unblock box in order to open the file.)
  * The [MasterLCModel](https://github.com/sillsdev/liblcm/blob/master/src/SIL.LCModel/MasterLCModel.xml) XML file, which is the latest model definition.
  * This [spreadsheet](https://downloads.languagetechnology.org/fieldworks/Documentation/MasterFieldWorksModel%20classes%20and%20fields%207000072.xlsx), which has two tabs, one for classes and the other for fields. (This also reflects the latest model.)
+ * The LCM code itself, which can be viewed [here](https://github.com/sillsdev/liblcm/tree/master/src).
 
-Additional technical documents on a variety of topics are available on the FieldWorks [support site](https://software.sil.org/fieldworks/support/technical-documents/).
-
-Finally, the LCM code can be viewed [here](https://github.com/sillsdev/liblcm/tree/master/src).
+Additionally, other technical documents on a variety of topics are available on the FieldWorks [support site](https://software.sil.org/fieldworks/support/technical-documents/).
