@@ -1,4 +1,4 @@
-The FieldWorks Language and Culture Model (LCM) is an object-oriented data model of all the linguistic, lexical, textual and grammatical information stored in a FieldWorks project. The model is described in [this document](https://downloads.languagetechnology.org/fieldworks/Documentation/FLEx%209.1%20Conceptual%20Model.pdf).
+The FieldWorks Language and Culture Model (LCM) is an object-oriented data model of all the linguistic, lexical, textual and grammatical information stored in a FieldWorks project. The model is described in [FW 9.1 Conceptual Model](https://downloads.languagetechnology.org/fieldworks/Documentation/FLEx%209.1%20Conceptual%20Model.pdf).
 
 Detailed information on using the LCM with Python (with or without FlexTools) is given in [Python for FlexTools and FLEx 9.1](https://downloads.languagetechnology.org/fieldworks/Documentation/Python%20for%20FlexTools%20and%20FLEx%209.1.pdf).
 
