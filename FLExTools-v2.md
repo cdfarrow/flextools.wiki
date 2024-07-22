@@ -66,3 +66,4 @@ Further Information
 * [Technical documentation](https://github.com/cdfarrow/flextools/wiki/Technical-documentation) on the FieldWorks data model.
 * FLExTools runs as a .NET application (using [Python.NET](https://github.com/pythonnet/pythonnet)), which means that any .NET libraries can be used by FLExTools modules.
 * FLExTools uses the [flexlibs](https://github.com/cdfarrow/flexlibs/wiki) library to interface with Fieldworks.
+* Custom applications can be built either using the flexlibs library directly, or by [customising](https://github.com/cdfarrow/flextools/wiki/Customising-FlexTools) some aspects of the appearance and behaviour of the FlexTools application.
