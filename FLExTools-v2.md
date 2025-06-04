@@ -22,7 +22,7 @@ For debugging, run ``FlexTools_Debug.vbs`` and check ``flextools.log`` for more 
 
 Linux
 -----
-(Information coming soon...)
+Unfortunately there are a number of obstacles to getting FLExTools to work with Fieldworks 9.1 and recent versions of Ubuntu. As of mid-2024 there's no solution in sight.
 
 Modules
 =======
