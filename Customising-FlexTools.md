@@ -6,6 +6,7 @@ FlexTools provides some options for creating a custom application with a simplif
     - A custom menu in the menu bar (with items such as opening a help file).
     - A custom title for the main window.
     - Custom content in the status bar.
+    - A custom application icon for the FlexTools windows (which is also shown in the Taskbar).
 2. The look and behaviour of FlexTools can be modified with these options:
     1. In flextools.ini:
         + WarnOnModify       - Set to False to disable the "Are you sure?" message when running in modify mode.
