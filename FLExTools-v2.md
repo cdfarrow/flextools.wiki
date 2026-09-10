@@ -1,9 +1,9 @@
 Introduction
 ============
 FLExTools version 2.3 is the latest version. It supports:
-* FieldWorks 9 (32 bit and 64 bit)
+* FieldWorks 9 (32-bit and 64-bit)
 * Python 3.8 - 3.13
-* Windows (32 bit and 64 bit)
+* Windows (32-bit and 64-bit)
 
 Setup
 =====
@@ -39,6 +39,8 @@ The following modules are included in FLExTools:
   * Export_Published_Headwords_To_File: writes all published headwords to a text file.
   * Export_Semantic_Domains_To_File: writes the whole semantic domain list to a text file.
   * Export_Texts_To_File: writes all texts to a text file.
+  * Export_All_Publications: writes all headwords from each publication to its own file.
+  * Export_Publication: writes all headwords from a selected publication to a file.
 
 * Duplicates
   * Find_Duplicate_Definitions: finds duplicate definitions in the same entry.
